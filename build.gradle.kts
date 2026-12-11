@@ -1,6 +1,6 @@
 plugins {
     kotlin("jvm") version "1.3.72"
-    kotlin("plugin.allopen") version "1.3.72"
+    kotlin("plugin.allopen") version "2.5.0"
     id("io.quarkus")
 }
 
